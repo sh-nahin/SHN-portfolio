@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="11th Lesson">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a3b00"/><stop offset="1" stop-color="#ff9d1f"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<rect x="90" y="70" width="620" height="360" rx="18" fill="#fff" opacity=".96"/>
+<rect x="90" y="70" width="620" height="44" rx="18" fill="#e9edf5"/><rect x="90" y="96" width="620" height="18" fill="#e9edf5"/>
+<circle cx="116" cy="92" r="6" fill="#ff6b6b"/><circle cx="136" cy="92" r="6" fill="#ffc247"/><circle cx="156" cy="92" r="6" fill="#4cc885"/>
+<rect x="120" y="135" width="250" height="140" rx="12" fill="#fff3df"/><polygon points="215,175 215,235 265,205" fill="#ff9d1f"/><rect x="400" y="135" width="280" height="30" rx="8" fill="#f1f4fa"/><circle cx="416" cy="195" r="9" fill="#d6ddee"/><rect x="438" y="188" width="200" height="14" rx="6" fill="#d6ddee"/><circle cx="416" cy="233" r="9" fill="#ff9d1f"/><rect x="438" y="226" width="180" height="14" rx="6" fill="#d6ddee"/><circle cx="416" cy="271" r="9" fill="#d6ddee"/><rect x="438" y="264" width="160" height="14" rx="6" fill="#d6ddee"/><rect x="120" y="300" width="560" height="14" rx="7" fill="#f1f4fa"/><rect x="120" y="300" width="360" height="14" rx="7" fill="#ff9d1f"/><rect x="120" y="340" width="170" height="60" rx="10" fill="#f1f4fa"/><rect x="310" y="340" width="170" height="60" rx="10" fill="#f1f4fa"/><rect x="500" y="340" width="180" height="60" rx="10" fill="#f1f4fa"/>
+<text x="400" y="470" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fff" opacity=".9">11th Lesson</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Biker Zone">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a0f1b"/><stop offset="1" stop-color="#e03a54"/></linearGradient></defs>
+<rect width="800" height="500" fill="url(#g)"/>
+<rect x="90" y="70" width="620" height="360" rx="18" fill="#fff" opacity=".96"/>
+<rect x="90" y="70" width="620" height="44" rx="18" fill="#e9edf5"/><rect x="90" y="96" width="620" height="18" fill="#e9edf5"/>
+<circle cx="116" cy="92" r="6" fill="#ff6b6b"/><circle cx="136" cy="92" r="6" fill="#ffc247"/><circle cx="156" cy="92" r="6" fill="#4cc885"/>
+<circle cx="215" cy="320" r="48" fill="none" stroke="#e03a54" stroke-width="12"/><circle cx="415" cy="320" r="48" fill="none" stroke="#e03a54" stroke-width="12"/><path d="M215 320 L285 220 L345 220 L415 320 M285 220 L320 320 M345 220 L365 190 L395 190" fill="none" stroke="#2a2f45" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><rect x="500" y="140" width="180" height="250" rx="14" fill="#f1f4fa"/><circle cx="590" cy="195" r="30" fill="#e03a54"/><rect x="530" y="245" width="120" height="12" rx="6" fill="#c9d1e6"/><rect x="545" y="270" width="90" height="10" rx="5" fill="#d6ddee"/><rect x="530" y="330" width="120" height="34" rx="17" fill="#e03a54"/>
+<text x="400" y="470" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="22" fill="#fff" opacity=".9">Biker Zone</text>
+</svg>

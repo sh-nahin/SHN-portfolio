@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme="folio-dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Safayet Hossain Nahin | Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Safayet Hossain Nahin: CSE graduate building full-stack web apps and applied ML/NLP systems. IEEE-published researcher."
+    />
+    <meta property="og:title" content="Safayet Hossain Nahin | Full Stack Developer" />
+    <meta property="og:description" content="Full-stack web development and applied ML/NLP. IEEE-published researcher." />
+    <meta property="og:image" content="/photo.jpg" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t !== "folio-light" && t !== "folio-dark") t = "folio-dark";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
